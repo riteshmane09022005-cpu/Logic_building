@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main()
+{
+  int Arr[] ={10,20,30,40};
+
+  int icnt = 0;
+
+  for(icnt = 0; icnt < 4 ; icnt++)     //loop counter
+
+  {
+   printf("%d\n",Arr[icnt]);
+  } 
+  
+    return EXIT_SUCCESS;  
+}
