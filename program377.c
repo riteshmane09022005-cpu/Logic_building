@@ -45,4 +45,3 @@ int main()
 
     return EXIT_SUCCESS;
 }
-Displaying program377.c.Next 
